@@ -37,6 +37,7 @@ button {
   --highlight-color: rgb(189, 195, 193);
   --operator-btn: rgb(6, 239, 220);
 }
+
 .container {
   height: 100vh;
   background: var(--main-bg-color);
@@ -44,6 +45,7 @@ button {
   align-items: center;
   justify-content: center;
 }
+
 @media screen and (min-width: 768px) {
   .container {
     height: 100vh;
@@ -55,6 +57,7 @@ button {
   padding: 10px;
   border-radius: 5px;
 }
+
 @media screen and (min-width: 768px) {
   .calculator {
     padding: 20px;
@@ -62,24 +65,23 @@ button {
   }
 }
 
-@media screen and (min-width: 320px) {
-  .calculator-btn,
-  .calculator-btn__equal,
-  .calculator-btn__operator,
-  .calculator-input {
-    width: 50px;
-    height: 50px;
-    border-radius: 7px;
-    margin: 3px;
-    border: 0;
-    outline: 0;
-    box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1),
-      -5px -5px 15px rgba(0, 0, 0, 0.2);
-    background-color: transparent;
-    color: var(--text-color);
-  }
+.calculator-btn,
+.calculator-btn__equal,
+.calculator-btn__operator,
+.calculator-input {
+  width: 50px;
+  height: 50px;
+  border-radius: 7px;
+  margin: 3px;
+  border: 0;
+  outline: 0;
+  box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1),
+    -5px -5px 15px rgba(0, 0, 0, 0.2);
+  background-color: transparent;
+  color: var(--text-color);
 }
-@media screen and (min-width: 768) {
+
+@media screen and (min-width: 768px) {
   .calculator-btn,
   .calculator-btn__equal,
   .calculator-btn__operator,
@@ -108,7 +110,8 @@ button {
   flex: 1;
   font-size: 25px;
 }
-@media screen and (min-width: 768) {
+
+@media screen and (min-width: 768px) {
   .calculator-input {
     font-size: 45px;
   }
@@ -118,7 +121,8 @@ button {
   width: 110px;
   color: var(--operator-btn);
 }
-@media screen and (min-width: 768) {
+
+@media screen and (min-width: 768px) {
   .calculator-btn__equal {
     width: 145px;
   }
