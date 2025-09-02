@@ -1,16 +1,11 @@
-const calculatorBtnOperator = document.querySelector(
-  ".calculator-btn__operator"
-);
 document.addEventListener("DOMContentLoaded", () => {
   const input = document.querySelector(".calculator-input");
   const btn = document.querySelectorAll(
     ".calculator-btn__operator, .calculator-btn, .calculator-btn__equal"
   );
-
   btn.forEach((b) => {
+    const value = b.value;
     b.addEventListener("click", () => {
-      const value = b.value;
-
       if (value === "AC") {
         input.value = "";
       } else if (value === "DE") {
